@@ -10,8 +10,9 @@
 }
 
 body{
-  background-image: url(assets/main-image.png);
-  background-size: cover
+  background-image: url(assets/bg.jpg);
+  background-size: cover;
+  
 
 }
 
@@ -20,7 +21,7 @@ body{
   width: 800px;
   background-color: #F0E8C2;
   border-radius: 24px;
-  margin: 48px auto;
+  margin: 48px auto 28px;
   box-sizing: border-box;
 }
 
@@ -57,4 +58,11 @@ ul{
 
 #preparation p + p {
   margin-top: 24px;
+}
+
+footer{
+  color: #F0E8C2;
+  text-align: center;
+  padding-bottom: 48px;
+
 }
